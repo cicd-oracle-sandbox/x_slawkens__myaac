@@ -1,0 +1,4 @@
+upstream: https://github.com/slawkens/myaac
+commit: 944457463ecef997b77bd36465aee5f1f7846ad8
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
